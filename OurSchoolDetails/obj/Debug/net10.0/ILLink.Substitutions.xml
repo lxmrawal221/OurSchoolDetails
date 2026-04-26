@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<linker>
+  <assembly fullname="OurSchoolDetails">
+    <resource name="FSharpSignatureData.OurSchoolDetails" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedData.OurSchoolDetails" action="remove"></resource>
+    <resource name="FSharpSignatureDataB.OurSchoolDetails" action="remove"></resource>
+    <resource name="FSharpSignatureCompressedDataB.OurSchoolDetails" action="remove"></resource>
+    <resource name="FSharpOptimizationData.OurSchoolDetails" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedData.OurSchoolDetails" action="remove"></resource>
+    <resource name="FSharpOptimizationDataB.OurSchoolDetails" action="remove"></resource>
+    <resource name="FSharpOptimizationCompressedDataB.OurSchoolDetails" action="remove"></resource>
+    <resource name="FSharpOptimizationInfo.OurSchoolDetails" action="remove"></resource>
+    <resource name="FSharpSignatureInfo.OurSchoolDetails" action="remove"></resource>
+  </assembly>
+</linker>

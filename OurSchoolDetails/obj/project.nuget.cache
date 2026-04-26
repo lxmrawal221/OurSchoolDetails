@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "BCmL1f9RNbA=",
+  "success": true,
+  "projectFilePath": "C:\\My Projects\\SchoolRecords\\OurSchoolDetails\\OurSchoolDetails\\OurSchoolDetails.fsproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Lenovo\\.nuget\\packages\\fsharp.core\\10.1.202\\fsharp.core.10.1.202.nupkg.sha512"
+  ],
+  "logs": []
+}
